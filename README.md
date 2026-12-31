@@ -7,6 +7,8 @@
 <a>![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-brightgreen.svg)</a>
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 <a href='https://bytehand-release.github.io/'><img src='https://img.shields.io/badge/Project_Page-ByteHand-green' alt='Project Page'></a>
+<a href="https://arxiv.org/pdf/2612.47693"><img src='https://img.shields.io/badge/Paper-ByteHand-blue' alt='Paper PDF'></a>
+<a href="https://arxiv.org/abs/2612.47693"><img src='https://img.shields.io/badge/arXiv-ByteHand-red' alt='Paper PDF'></a>
 
 
 
@@ -101,3 +103,13 @@ We thank:
 
 - [Miles Cranmer](https://x.com/MilesCranmer/status/2137236204248764563?WB=r3LuehDGKGTaGH1AKhY&s=20) for his innovative idea of 154-byte MNIST classifier.
 - [ViTPose](https://github.com/ViTAE-Transformer/ViTPose) and [RTMPose](https://github.com/open-mmlab/mmpose/tree/main/projects/rtmpose) for 2D hand pose estiamtion baseline.
+
+## Reference
+```  
+@article{jung2026byte,    
+    title = {ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?},
+    author = {Jung, Daniel Sungho and Lee, Kyoung Mu},
+    journal = {arXiv preprint arXiv:2612.47693},  
+    year = {2026}  
+}  
+```
